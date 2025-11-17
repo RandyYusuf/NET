@@ -1,0 +1,14 @@
+C:\MII\.NET\NET\Fundamental\BasicProgramming\bin\Debug\net8.0\BasicProgramming.exe
+C:\MII\.NET\NET\Fundamental\BasicProgramming\bin\Debug\net8.0\BasicProgramming.deps.json
+C:\MII\.NET\NET\Fundamental\BasicProgramming\bin\Debug\net8.0\BasicProgramming.runtimeconfig.json
+C:\MII\.NET\NET\Fundamental\BasicProgramming\bin\Debug\net8.0\BasicProgramming.dll
+C:\MII\.NET\NET\Fundamental\BasicProgramming\bin\Debug\net8.0\BasicProgramming.pdb
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.GeneratedMSBuildEditorConfig.editorconfig
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.AssemblyInfoInputs.cache
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.AssemblyInfo.cs
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.csproj.CoreCompileInputs.cache
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.dll
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\refint\BasicProgramming.dll
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.pdb
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\BasicProgramming.genruntimeconfig.cache
+C:\MII\.NET\NET\Fundamental\BasicProgramming\obj\Debug\net8.0\ref\BasicProgramming.dll

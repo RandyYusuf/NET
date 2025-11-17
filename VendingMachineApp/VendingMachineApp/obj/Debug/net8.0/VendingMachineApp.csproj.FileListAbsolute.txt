@@ -1,0 +1,15 @@
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\bin\Debug\net8.0\VendingMachineApp.exe
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\bin\Debug\net8.0\VendingMachineApp.deps.json
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\bin\Debug\net8.0\VendingMachineApp.runtimeconfig.json
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\bin\Debug\net8.0\VendingMachineApp.dll
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\bin\Debug\net8.0\VendingMachineApp.pdb
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.AssemblyInfoInputs.cache
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.AssemblyInfo.cs
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.csproj.CoreCompileInputs.cache
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.dll
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\refint\VendingMachineApp.dll
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.pdb
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.genruntimeconfig.cache
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\ref\VendingMachineApp.dll
+C:\MII\.NET\NET\VendingMachineApp\VendingMachineApp\obj\Debug\net8.0\VendingMachineApp.sourcelink.json
